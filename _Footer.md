@@ -1,2 +1,2 @@
 ---
-*ProjectPulse Documentation • Maintained with Antigravity & Archify • 100% Native Vector Diagrams*
+*ProjectPulse Authoritative Documentation • Maintained with Antigravity & Archify • 100% Native Vector Diagrams*

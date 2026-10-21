@@ -1,20 +1,27 @@
 # Welcome to the ProjectPulse Wiki
 
-> **Mission**: Local-first, zero-server project governance cockpit and Excel synchronization engine.
+> **Mission**: A local-first, zero-server project governance workstation and bi-directional Excel synchronization engine built in pure Vanilla HTML5, JavaScript, and CSS (~80,800 LOC).
 
-This wiki serves as the authoritative, zero-bloat engineering and system architecture documentation for **ProjectPulse**.
-
----
-
-## 📚 Core Documentation
-
-* 📐 **[Architecture & System Design](Architecture-and-System-Design)**: Native embedded vector diagrams detailing System Architecture, Core Workflows, Interaction Sequences, Data Flow Pipelines, and Application Lifecycles.
-* 🚀 **[Getting Started](Home)**: Fast path for running, verifying, and developing locally.
+Welcome to the official, authoritative engineering and user documentation for **ProjectPulse**. This wiki provides complete architectural specifications, functional catalogues, operational runbooks, data persistence designs, and performance engineering standards.
 
 ---
 
-## ⚡ Key Highlights
+## 🧭 Wiki Directory
 
-1. **Native Embedded Visualizations**: All architectural diagrams are rendered natively via GitHub-supported Mermaid syntax with zero external web view or broken link dependencies.
-2. **Offline-First & Local-First**: Engineered to run locally without cloud latency or third-party tracking.
-3. **Verified Quality**: Every layer is backed by automated deterministic test suites.
+| Section | Focus Areas | Key Contents |
+| :--- | :--- | :--- |
+| 🏛️ **[[Architecture-and-System-Design]]** | System & Technical Architecture | 5 Core Archify Mermaid diagrams: System Architecture, Governance Workflow, Excel Sync Sequence, Data Flow Pipeline, Workstation Lifecycle. |
+| 🚀 **[[Getting-Started-and-User-Guide]]** | Setup & Operational Runbook | Zero-build local execution, 20 curated UI themes, keyboard shortcuts, project setup, and daily workflows. |
+| 📊 **[[Operational-Views-and-Feature-Catalogue]]** | Functional Deep Dive | Comprehensive guide to all 10 operational views: Dashboard, Gantt, Deliveries (PDN), Scheduler, RAID, Team Hub, Defects, EVM. |
+| 💾 **[[Excel-Sync-and-Persistence-Engine]]** | State & Storage Tier | Global state schema (`P`), dual-tier persistence (localStorage & IndexedDB), and bi-directional SheetJS Excel engine. |
+| ⚡ **[[Performance-and-Microinteraction-Architecture]]** | UX & Engineering Standards | Zero-flicker interaction design, viewport-clamped tooltips, SVG/Canvas hybrid rendering, and 5-strategy column autofit. |
+
+---
+
+## ⚡ Core System Principles
+
+1. **Local-First & Air-Gapped**: Runs entirely within the browser client sandbox. Zero data leaves the local machine, eliminating cloud latency, API downtime, and compliance risks.
+2. **Pure Vanilla Engineering**: Zero node_modules or runtime build steps required. Fast load times, predictable execution, and minimal memory overhead.
+3. **Bi-Directional Spreadsheet Fidelity**: Seamlessly ingest and generate multi-sheet Excel workbooks (`.xlsx`) without data loss, formula corruption, or schema divergence.
+4. **Native Embedded Visualizations**: All architectural models are rendered as native vector Mermaid charts with zero broken links or external viewer dependencies.
+5. **Deterministic Durability**: Dual-engine storage with debounced write-behind caching ensures immediate recovery on unexpected tab closure or system reboots.

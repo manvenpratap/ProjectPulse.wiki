@@ -151,3 +151,39 @@ stateDiagram-v2
 * **`Excel_Reconciling`**: Asynchronous modal state during large workbook parsing to prevent thread blocking.
 * **`State_Persisted`**: Transitory checkpoint reached after debounced serialization, ensuring all modifications are durably saved.
 * **`Reports_Generated`**: Packaging state where Word (`.docx`), Excel (`.xlsx`), or PDF delivery documents are compiled and triggered for browser download.
+
+---
+
+## 🧩 6. Strategic Matrix & Architectural Topology
+
+```mermaid
+flowchart TD
+    subgraph FunctionalModules["Functional Modules (Rows)"]
+        M1["Core Engine"]
+        M2["Auth & Access"]
+        M3["Billing & Ledger"]
+        M4["Reporting Hub"]
+    end
+
+    subgraph TechnicalLayers["Technical Layers (Columns)"]
+        L1["Client / Frontend"]
+        L2["Server / Backend"]
+        L3["Database / Storage"]
+        L4["API / Integration"]
+    end
+
+    subgraph CellAnalytics["Cell Multi-Metric Intelligence"]
+        C1["Dominant Task Status\n(Completed / Blocked / In Progress)"]
+        C2["Multi-Status Micro Bar\n(Distribution %)"]
+        C3["Effort Variance\n(Estimated vs Actual Hours)"]
+        C4["Screen Count & GUI Readiness"]
+    end
+
+    FunctionalModules --> CellAnalytics
+    TechnicalLayers --> CellAnalytics
+```
+
+### Strategic Matrix Governance Capabilities
+* **Cross-Dimensional Visibility**: Intersects business-oriented Modules with architectural Layers to expose systemic bottlenecks (e.g., frontend tasks progressing while database storage layers lag).
+* **Multi-Mode Analytics**: Allows real-time toggling between **Status**, **Progress %**, **Task Volume**, **Effort (Est vs Act)**, and **GUI Screens** without re-querying the data source.
+* **Zero-Flicker Viewport Clamping**: Tooltips (`#matrix-tooltip`) are positioned using fixed viewport coordinates with boundary clamping to prevent document scroll expansion and flicker loops.
